@@ -47,7 +47,6 @@ src/core/      设置、滚动引擎、状态机、i18n（纯 TS，可单测）
 src/fab/       悬浮按钮、图标、Shadow DOM 宿主、控制器
 src/ui/        设置页与弹窗共用的 Preact 组件
 src/styles/    令牌、主题、强度与页面样式
-docs/          设计与实现计划（docs/superpowers）、AMO 材料
 ```
 
 ## 隐私
@@ -64,4 +63,4 @@ pnpm check:size
 pnpm zip
 ```
 
-把 `.output/*.zip` 上传到 [AMO 开发者中心](https://addons.mozilla.org/developers/)。扩展 ID 为 `scrollflip@tieng.dev`（首次上传前可改，上传后不可变）。商店文案、隐私问卷与截图清单见 `docs/amo/listing.md`。
+把 `.output/*.zip` 上传到 [AMO 开发者中心](https://addons.mozilla.org/developers/)。扩展 ID 为 `scrollflip@tieng.dev`（首次上传前可改，上传后不可变）。
