@@ -64,3 +64,7 @@ pnpm zip
 ```
 
 把 `.output/*.zip` 上传到 [AMO 开发者中心](https://addons.mozilla.org/developers/)。扩展 ID 为 `scrollflip@tieng.dev`（首次上传前可改，上传后不可变）。
+
+## 许可证
+
+以 [Mozilla Public License 2.0](./LICENSE) 发布。
