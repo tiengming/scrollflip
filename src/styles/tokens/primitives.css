@@ -1,0 +1,61 @@
+:root,
+:host {
+  /* Typography */
+  --sf-font-family:
+    system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --sf-font-size-2xs: 0.625rem;
+  --sf-font-size-xs: 0.75rem;
+  --sf-font-size-sm: 0.8125rem;
+  --sf-font-size-md: 0.875rem;
+  --sf-font-size-lg: 1rem;
+  --sf-font-size-xl: 1.25rem;
+  --sf-font-weight-regular: 400;
+  --sf-font-weight-medium: 500;
+  --sf-font-weight-semibold: 600;
+  --sf-line-height-tight: 1.2;
+  --sf-line-height-normal: 1.5;
+
+  /* Spacing */
+  --sf-space-1: 0.125rem;
+  --sf-space-2: 0.25rem;
+  --sf-space-3: 0.375rem;
+  --sf-space-4: 0.5rem;
+  --sf-space-5: 0.75rem;
+  --sf-space-6: 1rem;
+  --sf-space-7: 1.25rem;
+  --sf-space-8: 1.5rem;
+  --sf-space-9: 2rem;
+  --sf-space-10: 2.5rem;
+  --sf-space-11: 3rem;
+  --sf-space-12: 4rem;
+
+  /* Radii */
+  --sf-radius-xs: 0.25rem;
+  --sf-radius-sm: 0.375rem;
+  --sf-radius-md: 0.625rem;
+  --sf-radius-lg: 0.875rem;
+  --sf-radius-xl: 1.25rem;
+  --sf-radius-full: 999rem;
+
+  /* Borders */
+  --sf-border-width: 0.0625rem;
+
+  /* Motion */
+  --sf-duration-instant: 0ms;
+  --sf-duration-fast: 80ms;
+  --sf-duration-quick: 120ms;
+  --sf-duration-base: 180ms;
+  --sf-duration-slow: 280ms;
+  --sf-duration-slower: 420ms;
+  --sf-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --sf-ease-enter: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --sf-ease-exit: cubic-bezier(0.3, 0, 0.8, 0.15);
+  --sf-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Layers */
+  --sf-z-fab: 2147483646;
+
+  /* Opacity */
+  --sf-opacity-hidden: 0;
+  --sf-opacity-visible: 1;
+}

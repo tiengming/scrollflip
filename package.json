@@ -1,0 +1,41 @@
+{
+  "name": "scrollflip",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt -b firefox --mv3",
+    "build": "wxt build -b firefox --mv3",
+    "zip": "wxt zip -b firefox --mv3",
+    "prepare": "wxt prepare",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "check:tokens": "node scripts/check-tokens.ts",
+    "check:size": "node scripts/check-size.mjs",
+    "icons": "node scripts/icons.mjs",
+    "web-ext:lint": "web-ext lint --source-dir .output/firefox-mv3"
+  },
+  "dependencies": {
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/preact": "^3.2.6",
+    "@types/node": "^26.6.12",
+    "happy-dom": "^21.0.4",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2",
+    "web-ext": "^10.10.0",
+    "wxt": "^0.21.5"
+  },
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=22.6"
+  }
+}

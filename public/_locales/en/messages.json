@@ -1,0 +1,108 @@
+{
+  "extensionName": { "message": "ScrollFlip" },
+  "extensionDescription": {
+    "message": "One floating button between the top and the bottom of any page."
+  },
+  "action_scroll_to_top": { "message": "Back to top" },
+  "action_scroll_to_bottom": { "message": "Scroll to bottom" },
+  "tooltip_progress": {
+    "message": "$ACTION$ · $PERCENT$",
+    "placeholders": {
+      "action": { "content": "$1" },
+      "percent": { "content": "$2" }
+    }
+  },
+  "theme_aurora": { "message": "Aurora" },
+  "theme_ink": { "message": "Ink" },
+  "theme_ember": { "message": "Ember" },
+  "theme_mint": { "message": "Mint" },
+  "theme_neon": { "message": "Neon" },
+  "theme_paper": { "message": "Paper" },
+  "intensity_calm": { "message": "Calm" },
+  "intensity_flow": { "message": "Flow" },
+  "intensity_vivid": { "message": "Vivid" },
+  "popup_title": { "message": "ScrollFlip" },
+  "popup_enabled": { "message": "Enable ScrollFlip" },
+  "site_mode_default": { "message": "Default" },
+  "site_mode_off": { "message": "Off here" },
+  "site_mode_always": { "message": "Always show" },
+  "site_unavailable": { "message": "Unavailable on this page" },
+  "open_settings": { "message": "Open settings" },
+  "options_title": { "message": "ScrollFlip settings" },
+  "section_appearance": { "message": "Appearance" },
+  "section_behavior": { "message": "Behavior" },
+  "section_shortcuts": { "message": "Shortcuts" },
+  "section_sites": { "message": "Sites" },
+  "section_about": { "message": "About" },
+  "theme_label": { "message": "Theme" },
+  "color_scheme_label": { "message": "Color scheme" },
+  "scheme_auto": { "message": "Auto" },
+  "scheme_light": { "message": "Light" },
+  "scheme_dark": { "message": "Dark" },
+  "intensity_label": { "message": "Motion intensity" },
+  "size_label": { "message": "Button size" },
+  "size_small": { "message": "Small" },
+  "size_medium": { "message": "Medium" },
+  "size_large": { "message": "Large" },
+  "auto_hide_label": { "message": "Auto-hide" },
+  "auto_hide_always": { "message": "Always show" },
+  "auto_hide_auto": { "message": "Smart" },
+  "auto_hide_minimal": { "message": "Minimal" },
+  "auto_hide_at_top": { "message": "Also hide at the top" },
+  "scroll_animation_label": { "message": "Scroll animation" },
+  "scroll_instant": { "message": "Instant" },
+  "scroll_snappy": { "message": "Snappy" },
+  "scroll_smooth": { "message": "Smooth" },
+  "scroll_glide": { "message": "Glide" },
+  "position_label": { "message": "Position" },
+  "corner_br": { "message": "Bottom right" },
+  "corner_bl": { "message": "Bottom left" },
+  "corner_tr": { "message": "Top right" },
+  "corner_tl": { "message": "Top left" },
+  "offset_x": { "message": "Horizontal offset" },
+  "offset_y": { "message": "Vertical offset" },
+  "progress_ring_label": { "message": "Show progress ring" },
+  "tooltip_label": { "message": "Show tooltip" },
+  "reduced_motion_label": { "message": "Respect reduced motion" },
+  "shortcuts_enabled": { "message": "Enable shortcuts" },
+  "shortcut_to_top": { "message": "Back to top" },
+  "shortcut_to_bottom": { "message": "To bottom" },
+  "shortcut_invalid": {
+    "message": "Use at least one modifier (Alt, Ctrl, Shift or Cmd)"
+  },
+  "shortcut_reset": { "message": "Reset" },
+  "sites_excluded_title": { "message": "Never show on" },
+  "sites_always_title": { "message": "Always show on" },
+  "site_add_placeholder": { "message": "example.com" },
+  "site_add": { "message": "Add" },
+  "site_remove": {
+    "message": "Remove $HOST$",
+    "placeholders": { "host": { "content": "$1" } }
+  },
+  "site_invalid": { "message": "Enter a valid hostname" },
+  "site_duplicate": { "message": "That site is already in the list" },
+  "site_limit": {
+    "message": "You can save up to $LIMIT$ site rules",
+    "placeholders": { "limit": { "content": "$1" } }
+  },
+  "about_privacy_title": { "message": "Privacy" },
+  "about_privacy_body": {
+    "message": "ScrollFlip collects nothing and makes no network requests. Settings stay in your browser, and sync only through your own Firefox account."
+  },
+  "about_version": {
+    "message": "Version $VERSION$",
+    "placeholders": { "version": { "content": "$1" } }
+  },
+  "about_tagline": { "message": "One button between the top and the bottom." },
+  "about_craft_title": { "message": "Crafted with care" },
+  "about_craft_body": {
+    "message": "Six hand-drawn themes, three motion levels, and not a single icon or animation library. Built with WXT and Preact."
+  },
+  "about_repo": { "message": "Project on GitHub" },
+  "reset_settings": { "message": "Restore defaults" },
+  "reset_confirm": { "message": "Restore defaults?" },
+  "reset_confirm_action": { "message": "Restore" },
+  "cancel": { "message": "Cancel" },
+  "preview_title": { "message": "Live preview" },
+  "preview_hint": { "message": "Scroll the article to see the button change." }
+}

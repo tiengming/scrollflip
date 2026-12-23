@@ -1,0 +1,43 @@
+:root,
+:host {
+  --sf-fab-size: 48px;
+  --sf-fab-icon-size: 24px;
+  --sf-fab-ring-width: 2.5px;
+  --sf-fab-ring-gap: 3px;
+  --sf-hide-shift: 8px;
+  --sf-hide-scale: 0.94;
+  --sf-halo-scale: 1.14;
+  --sf-pulse-scale: 1.45;
+  --sf-fab-offset-x: 24px;
+  --sf-fab-offset-y: 24px;
+  --sf-ring-length: 100;
+  --sf-press-scale: 0.94;
+  --sf-hover-lift: -1px;
+  --sf-hover-glow-opacity: 0.35;
+  --sf-arrival-scale: 1.08;
+  --sf-fab-shadow: 0 2px 6px var(--sf-shadow-color), 0 8px 24px -6px var(--sf-shadow-color);
+  --sf-fab-shadow-hover: 0 4px 8px var(--sf-shadow-color), 0 12px 32px -8px var(--sf-shadow-color);
+  --sf-focus-ring-width: 2px;
+  --sf-focus-ring-offset: 3px;
+  --sf-tooltip-radius: 10px;
+  --sf-tooltip-padding: 4px 6px;
+  --sf-tooltip-gap: 6px;
+  --sf-tooltip-shift: 2px;
+  --sf-tooltip-font-size: 12px;
+  --sf-tooltip-shadow: 0 4px 16px var(--sf-shadow-color);
+}
+
+.sf-surface {
+  --sf-fab-ring-frame: calc(var(--sf-fab-ring-gap) + var(--sf-fab-ring-width));
+}
+
+.sf-surface[data-size="sm"] {
+  --sf-fab-size: 44px;
+  --sf-fab-icon-size: 20px;
+  --sf-fab-ring-width: 2px;
+}
+
+.sf-surface[data-size="lg"] {
+  --sf-fab-size: 56px;
+  --sf-fab-icon-size: 28px;
+}

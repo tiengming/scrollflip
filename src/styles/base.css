@@ -1,0 +1,43 @@
+:root,
+:host {
+  color-scheme: light dark;
+}
+
+[data-scheme="light"] {
+  color-scheme: light;
+}
+
+[data-scheme="dark"] {
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+@media (forced-colors: active) {
+  :root,
+  :host {
+    --sf-surface: ButtonFace;
+    --sf-surface-hover: ButtonFace;
+    --sf-surface-pressed: ButtonFace;
+    --sf-icon: ButtonText;
+    --sf-icon-muted: GrayText;
+    --sf-ring-track: GrayText;
+    --sf-ring-progress: Highlight;
+    --sf-ring-progress-end: Highlight;
+    --sf-focus: Highlight;
+    --sf-tooltip-surface: Canvas;
+    --sf-tooltip-text: CanvasText;
+    --sf-edge-highlight: Canvas;
+    --sf-shadow-color: transparent;
+    --sf-glow: transparent;
+  }
+}

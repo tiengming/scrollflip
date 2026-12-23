@@ -1,0 +1,7 @@
+.sf-fab {
+  color: var(--sf-icon);
+  margin: 0;
+  width: 100%;
+  border: 1px solid var(--sf-border-width);
+  transition: transform var(--sf-motion-icon-duration) var(--sf-ease-standard);
+}

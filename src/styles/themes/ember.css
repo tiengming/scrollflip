@@ -1,0 +1,16 @@
+[data-theme="ember"] {
+  --sf-surface: light-dark(oklch(0.985 0.012 75), oklch(0.2 0.02 30));
+  --sf-surface-hover: light-dark(oklch(0.96 0.018 75), oklch(0.24 0.025 30));
+  --sf-surface-pressed: light-dark(oklch(0.94 0.022 75), oklch(0.17 0.018 30));
+  --sf-icon: light-dark(oklch(0.3 0.05 40), oklch(0.96 0.02 75));
+  --sf-icon-muted: light-dark(oklch(0.45 0.05 40), oklch(0.78 0.04 60));
+  --sf-ring-track: light-dark(oklch(0.5 0.05 40 / 0.3), oklch(0.9 0.04 60 / 0.28));
+  --sf-ring-progress: light-dark(oklch(0.66 0.16 65), oklch(0.8 0.15 70));
+  --sf-ring-progress-end: light-dark(oklch(0.58 0.2 20), oklch(0.68 0.2 18));
+  --sf-glow: light-dark(oklch(0.7 0.17 50 / 0.32), oklch(0.7 0.18 40 / 0.5));
+  --sf-edge-highlight: light-dark(oklch(0.45 0.05 40 / 0.18), oklch(1 0 0 / 0.1));
+  --sf-shadow-color: light-dark(oklch(0.35 0.08 30 / 0.4), oklch(0.05 0.02 30 / 0.55));
+  --sf-focus: light-dark(oklch(0.58 0.19 35), oklch(0.82 0.14 60));
+  --sf-tooltip-surface: light-dark(oklch(0.22 0.025 30), oklch(0.32 0.03 30));
+  --sf-tooltip-text: light-dark(oklch(0.97 0.015 75), oklch(0.97 0.015 75));
+}

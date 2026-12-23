@@ -1,0 +1,45 @@
+[data-intensity="calm"] {
+  --sf-motion-icon-duration: var(--sf-duration-quick);
+  --sf-motion-press-duration: var(--sf-duration-fast);
+  --sf-motion-hide-duration: var(--sf-duration-base);
+  --sf-press-scale: 0.98;
+  --sf-hover-lift: 0px;
+  --sf-hover-glow-opacity: 0.15;
+  --sf-fab-ring-width: 2px;
+  --sf-arrival-scale: 1;
+  --sf-icon-flip-angle: 0deg;
+}
+
+[data-intensity="flow"] {
+  --sf-motion-icon-duration: var(--sf-duration-slow);
+  --sf-motion-press-duration: var(--sf-duration-quick);
+  --sf-motion-hide-duration: var(--sf-duration-slow);
+  --sf-press-scale: 0.94;
+  --sf-hover-lift: -1px;
+  --sf-hover-glow-opacity: 0.35;
+  --sf-fab-ring-width: 2.5px;
+  --sf-arrival-scale: 1.08;
+  --sf-icon-flip-angle: 90deg;
+}
+
+[data-intensity="vivid"] {
+  --sf-motion-icon-duration: var(--sf-duration-slower);
+  --sf-motion-press-duration: var(--sf-duration-base);
+  --sf-motion-hide-duration: var(--sf-duration-slower);
+  --sf-press-scale: 0.9;
+  --sf-hover-lift: -2px;
+  --sf-hover-glow-opacity: 0.55;
+  --sf-fab-ring-width: 3px;
+  --sf-arrival-scale: 1.14;
+  --sf-icon-flip-angle: 90deg;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-intensity]:not([data-motion="full"]) {
+    --sf-motion-icon-duration: 1ms;
+    --sf-motion-press-duration: 1ms;
+    --sf-motion-hide-duration: 1ms;
+    --sf-icon-flip-angle: 0deg;
+    --sf-arrival-scale: 1;
+  }
+}

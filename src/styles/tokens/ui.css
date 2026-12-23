@@ -1,0 +1,24 @@
+:root {
+  --sf-ui-bg: color-mix(in oklch, var(--sf-surface) 80%, var(--sf-icon) 4%);
+  --sf-ui-surface: var(--sf-surface);
+  --sf-ui-surface-raised: color-mix(in oklch, var(--sf-surface) 90%, var(--sf-icon) 3%);
+  --sf-ui-text: var(--sf-icon);
+  --sf-ui-muted: var(--sf-icon-muted);
+  --sf-ui-border: color-mix(in oklch, var(--sf-icon) 14%, transparent);
+  --sf-ui-border-strong: color-mix(in oklch, var(--sf-icon) 24%, transparent);
+  --sf-ui-accent: var(--sf-ring-progress);
+  --sf-ui-accent-soft: color-mix(in oklch, var(--sf-ring-progress) 14%, transparent);
+  --sf-ui-focus: var(--sf-focus);
+  --sf-ui-shadow: 0 0.5rem 2rem var(--sf-shadow-color);
+  --sf-ui-shadow-soft: 0 0.125rem 0.5rem var(--sf-shadow-color);
+  --sf-ui-skeleton: color-mix(in oklch, var(--sf-icon) 12%, transparent);
+  --sf-ui-skeleton-strong: color-mix(in oklch, var(--sf-icon) 22%, transparent);
+  --sf-ui-radius: var(--sf-radius-lg);
+  --sf-ui-radius-sm: var(--sf-radius-md);
+  --sf-ui-nav-width: 11rem;
+  --sf-ui-panel-width: 24rem;
+  --sf-ui-content-max: 78rem;
+  --sf-ui-preview-height: 37.5rem;
+  --sf-ui-transition: var(--sf-duration-base) var(--sf-ease-standard);
+  --sf-ui-focus-ring: var(--sf-focus-ring-width) solid var(--sf-ui-focus);
+}

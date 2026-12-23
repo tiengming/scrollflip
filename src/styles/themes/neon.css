@@ -1,0 +1,16 @@
+[data-theme="neon"] {
+  --sf-surface: light-dark(oklch(0.97 0.01 300), oklch(0.16 0.02 285));
+  --sf-surface-hover: light-dark(oklch(0.945 0.015 300), oklch(0.2 0.03 285));
+  --sf-surface-pressed: light-dark(oklch(0.92 0.02 300), oklch(0.13 0.02 285));
+  --sf-icon: light-dark(oklch(0.25 0.06 290), oklch(0.98 0.01 300));
+  --sf-icon-muted: light-dark(oklch(0.42 0.05 290), oklch(0.8 0.04 300));
+  --sf-ring-track: light-dark(oklch(0.4 0.05 290 / 0.3), oklch(0.9 0.05 300 / 0.3));
+  --sf-ring-progress: light-dark(oklch(0.6 0.18 190), oklch(0.82 0.16 190));
+  --sf-ring-progress-end: light-dark(oklch(0.6 0.22 330), oklch(0.75 0.22 330));
+  --sf-glow: light-dark(oklch(0.65 0.2 300 / 0.3), oklch(0.7 0.25 310 / 0.55));
+  --sf-edge-highlight: light-dark(oklch(0.45 0.06 290 / 0.18), oklch(1 0 0 / 0.14));
+  --sf-shadow-color: light-dark(oklch(0.3 0.08 300 / 0.4), oklch(0.02 0.01 285 / 0.6));
+  --sf-focus: light-dark(oklch(0.55 0.22 320), oklch(0.85 0.16 190));
+  --sf-tooltip-surface: light-dark(oklch(0.2 0.04 290), oklch(0.3 0.05 290));
+  --sf-tooltip-text: light-dark(oklch(0.98 0.01 300), oklch(0.98 0.01 300));
+}

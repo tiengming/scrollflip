@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ScrollFlip · 压力测试场</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      }
+
+      body {
+        margin: 0;
+        line-height: 1.6;
+      }
+
+      .hero,
+      .article,
+      .nested {
+        max-width: 46rem;
+        margin: 0 auto;
+        padding-inline: 1.5rem;
+      }
+
+      .hero {
+        padding-block: 3rem 1rem;
+      }
+
+      .hero h1 {
+        margin: 0 0 0.5rem;
+      }
+
+      .article {
+        padding-block: 0 6rem;
+      }
+
+      .article p {
+        margin: 0 0 1rem;
+      }
+
+      .nested {
+        margin-block: 2rem;
+      }
+
+      .panel {
+        height: 20rem;
+        padding: 1rem;
+        overflow-y: auto;
+        border: 1px solid rgb(128 128 128 / 0.35);
+        border-radius: 0.75rem;
+      }
+
+      .fixed-bottom {
+        position: fixed;
+        inset: auto 0 0 0;
+        display: flex;
+        align-items: center;
+        height: 3rem;
+        padding-inline: 1.5rem;
+        background: #222;
+        color: #fff;
+        font-size: 0.875rem;
+      }
+
+      .append {
+        position: fixed;
+        right: 6rem;
+        bottom: 4rem;
+        padding: 0.75rem 1rem;
+        border: 0;
+        border-radius: 999px;
+        background: #4b2a6b;
+        color: #fff;
+        cursor: pointer;
+      }
+
+      .stats {
+        position: fixed;
+        left: 1rem;
+        bottom: 4rem;
+        padding: 0.25rem 0.5rem;
+        border-radius: 0.25rem;
+        background: rgb(0 0 0 / 0.55);
+        color: #fff;
+        font-size: 0.75rem;
+        font-variant-numeric: tabular-nums;
+      }
+
+      @media print {
+        .fixed-bottom,
+        .append,
+        .stats {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <h1>ScrollFlip 压力测试场</h1>
+      <p>
+        2 万节点长页 + 嵌套滚动面板 + 懒加载追加 + 固定底栏。加载扩展后检查：一键到底是否续滚、目标容器切换、自动隐藏与帧率。
+      </p>
+    </header>
+
+    <main class="article" id="article"></main>
+
+    <section class="nested">
+      <h2>嵌套滚动面板</h2>
+      <div class="panel" id="panel"></div>
+    </section>
+
+    <button class="append" id="append" type="button">追加内容</button>
+    <div class="stats" id="stats"></div>
+    <div class="fixed-bottom">固定底栏 · 检查悬浮按钮是否遮挡</div>
+
+    <script>
+      const makeParagraphs = (count, prefix) => {
+        const fragment = document.createDocumentFragment();
+        for (let index = 0; index < count; index += 1) {
+          const paragraph = document.createElement('p');
+          paragraph.textContent = `${prefix} ${index} · ScrollFlip stress node · lorem ipsum dolor sit amet`;
+          fragment.append(paragraph);
+        }
+        return fragment;
+      };
+
+      document.getElementById('article').append(makeParagraphs(16000, '正文段落'));
+      document.getElementById('panel').append(makeParagraphs(4000, '面板段落'));
+
+      let extra = 0;
+      const updateStats = () => {
+        const elements = document.querySelectorAll('*').length;
+        const height = document.documentElement.scrollHeight;
+        document.getElementById('stats').textContent =
+          `元素 ${elements} · 追加 ${extra} · 高度 ${height}px`;
+      };
+
+      document.getElementById('append').addEventListener('click', () => {
+        document.getElementById('article').append(makeParagraphs(2000, '追加段落'));
+        extra += 2000;
+        updateStats();
+      });
+
+      updateStats();
+    </script>
+  </body>
+</html>

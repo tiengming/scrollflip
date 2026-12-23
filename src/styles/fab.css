@@ -1,0 +1,281 @@
+.sf-surface {
+  position: fixed;
+  z-index: var(--sf-z-fab);
+  width: var(--sf-fab-size);
+  height: var(--sf-fab-size);
+  pointer-events: none;
+  font-family: var(--sf-font-family);
+  -webkit-font-smoothing: antialiased;
+  opacity: var(--sf-opacity-visible);
+  transform: translateY(0) scale(1);
+  transition:
+    opacity var(--sf-motion-hide-duration) var(--sf-ease-exit),
+    transform var(--sf-motion-hide-duration) var(--sf-ease-enter);
+}
+
+.sf-surface[data-positioning="absolute"] {
+  position: absolute;
+}
+
+.sf-surface[data-corner="br"] {
+  right: var(--sf-user-offset-x, var(--sf-fab-offset-x));
+  bottom: var(--sf-user-offset-y, var(--sf-fab-offset-y));
+}
+
+.sf-surface[data-corner="bl"] {
+  left: var(--sf-user-offset-x, var(--sf-fab-offset-x));
+  bottom: var(--sf-user-offset-y, var(--sf-fab-offset-y));
+}
+
+.sf-surface[data-corner="tr"] {
+  right: var(--sf-user-offset-x, var(--sf-fab-offset-x));
+  top: var(--sf-user-offset-y, var(--sf-fab-offset-y));
+}
+
+.sf-surface[data-corner="tl"] {
+  left: var(--sf-user-offset-x, var(--sf-fab-offset-x));
+  top: var(--sf-user-offset-y, var(--sf-fab-offset-y));
+}
+
+.sf-surface[data-visible="false"] {
+  opacity: var(--sf-opacity-hidden);
+  transform: translateY(var(--sf-hide-shift)) scale(var(--sf-hide-scale));
+}
+
+.sf-fab {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--sf-radius-full);
+  background-color: var(--sf-surface);
+  color: var(--sf-icon);
+  box-shadow: var(--sf-fab-shadow);
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+  transform: translateY(0) scale(1);
+  transition:
+    background-color var(--sf-duration-base) var(--sf-ease-standard),
+    box-shadow var(--sf-duration-base) var(--sf-ease-standard),
+    transform var(--sf-motion-press-duration) var(--sf-ease-spring);
+}
+
+.sf-fab::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: var(--sf-border-width) solid var(--sf-edge-highlight);
+  border-radius: inherit;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.sf-fab:hover {
+  background-color: var(--sf-surface-hover);
+  box-shadow: var(--sf-fab-shadow-hover);
+  transform: translateY(var(--sf-hover-lift));
+}
+
+.sf-fab:active {
+  background-color: var(--sf-surface-pressed);
+  transform: scale(var(--sf-press-scale));
+}
+
+.sf-fab:focus-visible {
+  outline: var(--sf-focus-ring-width) solid var(--sf-focus);
+  outline-offset: var(--sf-focus-ring-offset);
+}
+
+.sf-halo {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--sf-glow);
+  opacity: 0;
+  transform: scale(1);
+  transition:
+    opacity var(--sf-duration-base) var(--sf-ease-standard),
+    transform var(--sf-motion-press-duration) var(--sf-ease-spring);
+}
+
+.sf-fab:hover .sf-halo {
+  opacity: var(--sf-hover-glow-opacity);
+}
+
+.sf-fab:active .sf-halo {
+  opacity: var(--sf-hover-glow-opacity);
+  transform: scale(var(--sf-halo-scale));
+}
+
+.sf-ring {
+  position: absolute;
+  left: calc(0px - var(--sf-fab-ring-frame));
+  top: calc(0px - var(--sf-fab-ring-frame));
+  width: calc(100% + var(--sf-fab-ring-frame) + var(--sf-fab-ring-frame));
+  height: calc(100% + var(--sf-fab-ring-frame) + var(--sf-fab-ring-frame));
+  overflow: visible;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+
+.sf-ring__track,
+.sf-ring__progress {
+  fill: none;
+  stroke-width: var(--sf-fab-ring-width);
+  vector-effect: non-scaling-stroke;
+}
+
+.sf-ring__track {
+  stroke: var(--sf-ring-track);
+}
+
+.sf-ring__stop-start {
+  stop-color: var(--sf-ring-progress);
+}
+
+.sf-ring__stop-end {
+  stop-color: var(--sf-ring-progress-end);
+}
+
+.sf-ring__progress {
+  stroke-linecap: round;
+  stroke-dasharray: var(--sf-ring-length);
+  stroke-dashoffset: var(--sf-dash-offset, var(--sf-ring-length));
+  transition: stroke-dashoffset var(--sf-duration-quick) linear;
+}
+
+.sf-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--sf-fab-icon-size);
+  height: var(--sf-fab-icon-size);
+}
+
+.sf-icon__up,
+.sf-icon__down {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  backface-visibility: hidden;
+  transition:
+    transform var(--sf-motion-icon-duration) var(--sf-ease-spring),
+    opacity var(--sf-motion-icon-duration) var(--sf-ease-standard);
+}
+
+.sf-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.sf-icon__up {
+  opacity: 1;
+  transform: rotateX(0deg);
+}
+
+.sf-icon__down {
+  opacity: 0;
+  transform: rotateX(calc(0deg - var(--sf-icon-flip-angle)));
+}
+
+.sf-surface[data-icon="down"] .sf-icon__up {
+  opacity: 0;
+  transform: rotateX(var(--sf-icon-flip-angle));
+}
+
+.sf-surface[data-icon="down"] .sf-icon__down {
+  opacity: 1;
+  transform: rotateX(0deg);
+}
+
+.sf-tooltip {
+  position: absolute;
+  padding: var(--sf-tooltip-padding);
+  border-radius: var(--sf-tooltip-radius);
+  background: var(--sf-tooltip-surface);
+  color: var(--sf-tooltip-text);
+  font-size: var(--sf-tooltip-font-size);
+  font-weight: var(--sf-font-weight-medium);
+  line-height: var(--sf-line-height-tight);
+  white-space: nowrap;
+  box-shadow: var(--sf-tooltip-shadow);
+  opacity: 0;
+  transform: translateY(var(--sf-tooltip-shift));
+  transition:
+    opacity var(--sf-duration-base) var(--sf-ease-standard),
+    transform var(--sf-duration-base) var(--sf-ease-standard);
+  pointer-events: none;
+}
+
+.sf-surface[data-corner="br"] .sf-tooltip,
+.sf-surface[data-corner="bl"] .sf-tooltip {
+  bottom: calc(100% + var(--sf-tooltip-gap));
+}
+
+.sf-surface[data-corner="tr"] .sf-tooltip,
+.sf-surface[data-corner="tl"] .sf-tooltip {
+  top: calc(100% + var(--sf-tooltip-gap));
+}
+
+.sf-surface[data-corner="br"] .sf-tooltip,
+.sf-surface[data-corner="tr"] .sf-tooltip {
+  right: 0;
+}
+
+.sf-surface[data-corner="bl"] .sf-tooltip,
+.sf-surface[data-corner="tl"] .sf-tooltip {
+  left: 0;
+}
+
+.sf-surface:hover .sf-tooltip,
+.sf-surface:focus-within .sf-tooltip {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: var(--sf-duration-slower);
+}
+
+.sf-pulse {
+  position: absolute;
+  inset: 0;
+  border: var(--sf-border-width) solid var(--sf-ring-progress);
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+  animation: sf-pulse var(--sf-duration-slower) var(--sf-ease-enter) forwards;
+}
+
+@keyframes sf-pulse {
+  from {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(var(--sf-pulse-scale));
+  }
+}
+
+@media (forced-colors: active) {
+  .sf-fab {
+    border: var(--sf-border-width) solid ButtonText;
+  }
+
+  .sf-ring__progress {
+    stroke: Highlight;
+  }
+}
+
+@media print {
+  .sf-surface {
+    display: none;
+  }
+}

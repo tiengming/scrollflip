@@ -1,0 +1,7 @@
+node_modules/
+.output/
+.wxt/
+.superpowers/
+coverage/
+*.log
+.DS_Store
